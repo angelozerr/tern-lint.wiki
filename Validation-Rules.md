@@ -2,16 +2,26 @@
 
 At first you can see test [run.js](https://github.com/angelozerr/tern.lint/blob/master/test/run.js) to see cases manages with tern lint plugin.
 
+The following screenshot uses CodeMirror as editor and teh CodeMirror addon [tern-lint.js](https://github.com/angelozerr/tern.lint/blob/master/codemirror/addon/lint/tern-lint.js)
+ 
 ## Property validation rules
 
 ### Unknown property
 
+![CodeMirror & Unknown Property](https://github.com/angelozerr/tern.lint/wiki/images/CodeMirrorAddon_UnknownProperty.png)
+
 ### Property is not a function
+
+![CodeMirror & Not a function](https://github.com/angelozerr/tern.lint/wiki/images/CodeMirrorAddon_NotAFunction.png)
 
 ## Identifier validation rules
 
 ### Unknown Identifier
 
+![CodeMirror & Unknown Identifier](https://github.com/angelozerr/tern.lint/wiki/images/CodeMirrorAddon_UnknownIdentifier.png)
+
 ## Function argument rules
 
 ### Invalid argument
+
+![CodeMirror & Invalid Argument](https://github.com/angelozerr/tern.lint/wiki/images/CodeMirrorAddon_InvalidArgument.png)
