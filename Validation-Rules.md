@@ -8,20 +8,30 @@ The following screenshot uses CodeMirror as editor and teh CodeMirror addon [ter
 
 ### Unknown property
 
-![CodeMirror & Unknown Property](https://github.com/angelozerr/tern.lint/wiki/images/CodeMirrorAddon_UnknownProperty.png)
+![CodeMirror & Unknown Property](images/CodeMirrorAddon_UnknownProperty.png)
 
 ### Property is not a function
 
-![CodeMirror & Not a function](https://github.com/angelozerr/tern.lint/wiki/images/CodeMirrorAddon_NotAFunction.png)
+![CodeMirror & Not a function](images/CodeMirrorAddon_NotAFunction.png)
 
 ## Identifier validation rules
 
 ### Unknown Identifier
 
-![CodeMirror & Unknown Identifier](https://github.com/angelozerr/tern.lint/wiki/images/CodeMirrorAddon_UnknownIdentifier.png)
+![CodeMirror & Unknown Identifier](images/CodeMirrorAddon_UnknownIdentifier.png)
 
 ## Function argument rules
 
 ### Invalid argument
 
-![CodeMirror & Invalid Argument](https://github.com/angelozerr/tern.lint/wiki/images/CodeMirrorAddon_InvalidArgument.png)
+![CodeMirror & Invalid Argument](images/CodeMirrorAddon_InvalidArgument.png)
+
+## Unused declaration validation rules
+
+### Unused variable
+
+![CodeMirror & Unused variable](images/CodeMirrorAddon_UnusedVariable.png)
+
+### Unused function
+
+![CodeMirror & Unused function](images/CodeMirrorAddon_UnusedFunction.png)
