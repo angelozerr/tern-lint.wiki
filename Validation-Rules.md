@@ -28,7 +28,7 @@ If you want to use tern [lint.js](https://github.com/angelozerr/tern.lint/blob/m
 
 ![CodeMirror & Invalid Argument](images/CodeMirrorAddon_InvalidArgument.png)
 
-### Invalid Regular Expression
+### Invalid regular expression
 
 ![CodeMirror & Invalid RegExp](images/CodeMirrorAddon_InvalidRegExp.png)
 
