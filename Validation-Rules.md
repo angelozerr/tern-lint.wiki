@@ -1,10 +1,8 @@
 # Validation Rules
 
-At first you can see test [run.js](https://github.com/angelozerr/tern.lint/blob/master/test/run.js) to see cases manages with tern [lint.js](https://github.com/angelozerr/tern.lint/blob/master/plugin/lint.js) plugin.
+The following screenshots use [CodeMirror](http://codemirror.net/) as editor and the CodeMirror addon [tern-lint.js](https://github.com/angelozerr/tern-lint/blob/master/codemirror/addon/lint/tern-lint.js) to display validation markers coming from the tern [lint.js](https://github.com/angelozerr/tern-lint/blob/master/lint.js) plugin.
 
-The following screenshots use [CodeMirror](http://codemirror.net/) as editor and the CodeMirror addon [tern-lint.js](https://github.com/angelozerr/tern.lint/blob/master/codemirror/addon/lint/tern-lint.js) to display validation markers coming from the tern [lint.js](https://github.com/angelozerr/tern.lint/blob/master/plugin/lint.js) plugin.
-
-If you want to use tern [lint.js](https://github.com/angelozerr/tern.lint/blob/master/plugin/lint.js) plugin with other editor (like Eclipse IDE, Emacs, etc), please read [Integration](https://github.com/angelozerr/tern.lint/wiki/Integration) page.
+If you want to use tern [lint.js](https://github.com/angelozerr/tern-lint/blob/master/lint.js) plugin with other editor (like Eclipse IDE, Emacs, etc), please read [Editors](https://github.com/angelozerr/tern-lint/wiki/Editors) page.
 
 ## Property validation rules
 

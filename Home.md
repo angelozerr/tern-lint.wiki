@@ -1,1 +1,7 @@
-Welcome to the tern.lint wiki!
+# tern-lint
+
+- [Usage](Home)
+  - [Editors](Editors)
+  - [Command line](Command-Line)  
+- [Validation Rules](Validation-Rules)
+- [Tests](Tests)
