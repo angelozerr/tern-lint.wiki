@@ -27,3 +27,7 @@ To use JSDoc annotations , your `.tern-project` must declare `doc_comment` with 
 ### Array
 
 ![Invalid item by using JSDoc](images/CodeMirrorAddon_InvalidItemArrayByUsingJSDoc.png)
+
+### @returns
+
+![@returns of JSDoc](images/CodeMirrorAddon_JSDocReturns.png)
