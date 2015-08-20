@@ -3,5 +3,7 @@
 - [Usage](Home)
   - [Editors](Editors)
   - [Command line](Command-Line)  
-- [Validation Rules](Validation-Rules)
+- - **Validation Rules**
+  - [Rules](Validation-Rules)
+  - [JSDoc](Validation-JSDoc)
 - [Tests](Tests)
