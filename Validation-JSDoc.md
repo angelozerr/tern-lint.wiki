@@ -17,3 +17,13 @@ To use JSDoc annotations , your `.tern-project` must declare `doc_comment` with 
   }
 }
 ```
+
+## Features
+
+### Simple
+
+![Type mismatch by using JSDoc](images/CodeMirrorAddon_TypeMismatchByUsingJSDoc.png)
+
+### Array
+
+![Invalid item by using JSDoc](images/CodeMirrorAddon_InvalidItemArrayByUsingJSDoc.png)
