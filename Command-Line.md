@@ -17,7 +17,7 @@ $ cd your/folder/which/contains/javascript/files
 Execute the lint :
 
 ```
-$ lint --format
+$ lint --format=pretty
 ```
 
 This command loop for each JavaScript files of the `your/folder/which/contains/javascript/files` folder and validate each files.
@@ -67,7 +67,7 @@ If `your/folder/which/contains/javascript/files` contains a `.tern-project`, it 
 
 The `lint` command waits several optional parameters : 
 
- * **--format** to format result messages with indentation.
+ * **--format=[json,pretty,vim]** to format result messages as one line of json, with indentation, or for vim parsing
  * **--strip-crs** see tern manual.
  * **--disable-loading-local** see tern manual.
  * **--verbose** see tern manual.
